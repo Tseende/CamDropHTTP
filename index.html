@@ -3,44 +3,73 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CamDrop — Sony photos, RAW and video, wirelessly to your iPhone and iPad</title>
+  <title>CamDrop — Photos from Sony cameras, straight to your iPhone, iPad and Mac. Over Wi-Fi.</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/Logo.png">
 </head>
-<body>
+<body class="index">
   <div class="wrap">
 
     <nav class="topnav">
       <span class="brand">CamDrop</span>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
-      <span class="lang-switch"><span class="current">EN</span> · <a href="ru/index.html" hreflang="ru">RU</a></span>
+      <div class="language">
+        <button popovertarget="languages" aria-label="English">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+          EN
+        </button>
+        <div id="languages" popover>
+          <a lang="en" hreflang="en" href="index.html" aria-current="page">English</a>
+          <a lang="ru" hreflang="ru" href="ru/index.html">Русский</a>
+          <a lang="de" hreflang="de" href="de/index.html">Deutsch</a>
+          <a lang="es" hreflang="es" href="es/index.html">Español</a>
+          <a lang="fr" hreflang="fr" href="fr/index.html">Français</a>
+          <a lang="it" hreflang="it" href="it/index.html">Italiano</a>
+          <a lang="pt-BR" hreflang="pt-BR" href="pt-br/index.html">Português (Brasil)</a>
+          <a lang="ja" hreflang="ja" href="ja/index.html">日本語</a>
+          <a lang="ko" hreflang="ko" href="ko/index.html">한국어</a>
+          <a lang="zh-Hans" hreflang="zh-Hans" href="zh-hans/index.html">简体中文</a>
+        </div>
+      </div>
     </nav>
 
     <header class="hero">
-      <svg class="icon" width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true">
-        <rect x="4" y="8" width="24" height="18" rx="3" stroke="currentColor" stroke-width="2.5"/>
-        <circle cx="16" cy="17" r="5" stroke="currentColor" stroke-width="2.5"/>
-        <path d="M34 22v10M34 32l-4.5-4.5M34 32l4.5-4.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="M28 36h12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
-      </svg>
-      <h1>Your Sony photos on your iPhone and iPad. Wirelessly.</h1>
-      <p class="tagline">Photos, full RAW (ARW) and video — straight from your camera over its own Wi-Fi. No cables, no cloud, no account.</p>
+      <div class="intro">
+        <h1>Photos from Sony cameras, straight to your iPhone, iPad and Mac. <em>Over Wi-Fi.</em></h1>
+        <p class="tagline">Photos, full RAW (ARW) and video — straight from your camera over its own Wi-Fi. No cables, no cloud, no account.</p>
+        <div class="platforms">
+          <a href="https://apps.apple.com/app/camdrop-raw-photo-transfer/id6817102210?platform=iphone" aria-label="iPhone · App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 19h2"/></svg>iPhone</a>
+          <a href="https://apps.apple.com/app/camdrop-raw-photo-transfer/id6817102210?platform=ipad" aria-label="iPad · App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M10 19h4"/></svg>iPad</a>
+          <a href="https://apps.apple.com/app/camdrop-raw-photo-transfer/id6817102210?platform=mac" aria-label="Mac · App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4M8 21h8"/></svg>Mac</a>
+        </div>
+      </div>
+      <div class="finder" role="group" aria-label="Photos">
+        <input type="radio" name="scene" id="City" aria-label="Cyclist in the city" checked>
+        <img class="scene" src="assets/FinderCity.jpg" alt="">
+        <label for="City"><img src="assets/FinderCity.jpg" alt=""></label>
+        <input type="radio" name="scene" id="Flight" aria-label="Bird over water">
+        <img class="scene" src="assets/FinderFlight.jpg" alt="">
+        <label for="Flight"><img src="assets/FinderFlight.jpg" alt=""></label>
+        <input type="radio" name="scene" id="Portrait" aria-label="Portrait">
+        <img class="scene" src="assets/FinderPortrait.jpg" alt="">
+        <label for="Portrait"><img src="assets/FinderPortrait.jpg" alt=""></label>
+        <div class="focus" aria-hidden="true"></div>
+      </div>
     </header>
 
     <main>
       <ul class="points">
-        <li><span class="dot">→</span><span>Full RAW (ARW) + JPEG + video transfer over the camera's Wi-Fi.</span></li>
-        <li><span class="dot">→</span><span>RAW+JPEG is saved as one photo in Photos — the JPEG you see, the RAW attached for editors like Lightroom.</span></li>
-        <li><span class="dot">→</span><span>No account, no analytics. Your photos never go to the cloud.</span></li>
-        <li><span class="dot">→</span><span>One app for iPhone and iPad, in 10 languages. A camera saved on your iPhone is ready on your iPad through iCloud Keychain.</span></li>
-        <li><span class="dot">→</span><span>Your first 50 RAW and video files are free. Then one purchase — no subscription, for iPhone and iPad.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8q10-9 20 0M5 12q7-6 14 0M8.5 16q3.5-3 7 0M12 20h.1"/></svg><span>Full RAW (ARW) + JPEG + video transfer over the camera's Wi-Fi.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg><span>RAW+JPEG is saved as one photo in Photos — the JPEG you see, the RAW attached for editors like Lightroom.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 6v5q0 7 9 11 9-4 9-11V6zM8 12l3 3 5-6"/></svg><span>No account, no analytics. Your photos never go to the cloud.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 19H4q-2 0-2-2V5q0-2 2-2h10q2 0 2 2v2M14 10h6q2 0 2 2v8q0 2-2 2h-6q-2 0-2-2v-8q0-2 2-2M16 19h2"/></svg><span>One app for iPhone, iPad and Mac, in 10 languages. A camera saved on your iPhone is ready on your iPad through iCloud Keychain.</span></li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 15 9l7 3-7 3-3 7-3-7-7-3 7-3z"/></svg><span>Your first 50 RAW and video files are free. Then one purchase — no subscription, for iPhone, iPad and Mac.</span></li>
       </ul>
 
-      <p class="note">Tested with Sony a6700. More models during the beta.</p>
-
-      <p class="note">Questions or ideas? Write to <a href="mailto:wertyal094@gmail.com">wertyal094@gmail.com</a></p>
-
-      <span class="badge">Coming soon to the App Store</span>
+      <div class="notes">
+        <a class="contact" href="mailto:wertyal094@gmail.com?subject=CamDrop"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="m3 6 9 7 9-7"/></svg>Questions and feedback</a>
+      </div>
     </main>
 
     <footer>
